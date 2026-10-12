@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Material Form</string>
+    <string name="form_title">Регистрация профиля</string>
+    <string name="form_subtitle">Заполните данные пользователя</string>
+
+    <string name="label_name">Имя и Фамилия</string>
+    <string name="hint_name">Иван Иванов</string>
+    <string name="error_name">Введите корректное имя (мин. 3 символа)</string>
+
+    <string name="label_email">Электронная почта</string>
+    <string name="hint_email">example@domain.com</string>
+    <string name="error_email">Введите корректный E-mail</string>
+
+    <string name="label_phone">Номер телефона</string>
+    <string name="hint_phone">+7 (999) 000-00-00</string>
+    <string name="error_phone">Введите номер телефона (мин. 10 цифр)</string>
+
+    <string name="label_role">Специализация</string>
+    <string name="hint_role">Выберите роль</string>
+    <string name="error_role">Пожалуйста, выберите специализацию</string>
+
+    <string name="label_password">Пароль</string>
+    <string name="error_password">Пароль должен содержать минимум 6 символов</string>
+
+    <string name="label_about">О себе</string>
+    <string name="hint_about">Коротко опишите свой опыт...</string>
+
+    <string name="label_terms">Я согласен с условиями использования и обработкой персональных данных</string>
+    <string name="error_terms">Необходимо принять условия</string>
+
+    <string name="btn_submit">Зарегистрироваться</string>
+    <string name="btn_reset">Сбросить форму</string>
+
+    <string name="success_title">Профиль успешно создан!</string>
+    <string name="snack_success">Данные формы успешно отправлены!</string>
+</resources>

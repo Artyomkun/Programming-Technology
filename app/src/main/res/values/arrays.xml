@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="form_roles">
+        <item>Android Разработчик</item>
+        <item>iOS Разработчик</item>
+        <item>Backend Разработчик</item>
+        <item>UI/UX Дизайнер</item>
+        <item>QA Инженер</item>
+        <item>Project Manager</item>
+    </string-array>
+</resources>
