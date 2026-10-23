@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph_dz9"
+    app:startDestination="@id/dz9First">
+
+    <fragment
+        android:id="@+id/dz9First"
+        android:name="homework.DZ_9.FirstFragment"
+        android:label="@string/dz9_title_first"
+        tools:layout="@layout/fragment_dz9_first">
+        <action
+            android:id="@+id/action_dz9First_to_dz9Second"
+            app:destination="@id/dz9Second" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/dz9Second"
+        android:name="homework.DZ_9.SecondFragment"
+        android:label="@string/dz9_title_second"
+        tools:layout="@layout/fragment_dz9_second">
+        <action
+            android:id="@+id/action_dz9Second_to_dz9Third"
+            app:destination="@id/dz9Third" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/dz9Third"
+        android:name="homework.DZ_9.ThirdFragment"
+        android:label="@string/dz9_title_third"
+        tools:layout="@layout/fragment_dz9_third" />
+
+</navigation>

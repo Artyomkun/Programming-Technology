@@ -3,6 +3,7 @@ import org.gradle.kotlin.dsl.implementation
 plugins {
     id("com.android.application")
     id("org.jetbrains.kotlin.plugin.compose")
+    id("com.google.devtools.ksp") version "2.3.13"
 }
 
 group = "org.example"
@@ -49,4 +50,11 @@ dependencies {
     implementation(libs.fragmentKtx)
     implementation(libs.material)
     implementation(libs.coreSplashscreen)
+    implementation(libs.navigation.fragment)
+    implementation(libs.navigation.ui)
+    implementation(libs.lottie)
+    implementation(libs.roomRuntime)
+    implementation(libs.roomKtx)
+    implementation(libs.lifecycleRuntimeKtx)
+    ksp(libs.roomCompiler)
 }

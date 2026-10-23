@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/dz9First"
+        android:icon="@drawable/ic_home"
+        android:title="@string/dz9_title_first" />
+
+    <item
+        android:id="@+id/dz9Second"
+        android:icon="@drawable/ic_list"
+        android:title="@string/dz9_title_second" />
+
+    <item
+        android:id="@+id/dz9Third"
+        android:icon="@drawable/ic_settings"
+        android:title="@string/dz9_title_third" />
+
+</menu>

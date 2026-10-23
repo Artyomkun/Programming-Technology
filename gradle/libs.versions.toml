@@ -1,23 +1,37 @@
 [versions]
 appcompat = "1.8.0"
+comAndroidApplicationGradlePlugin = "9.5.1"
+comGoogleDevtoolsKspGradlePlugin = "2.3.13"
 coreKtx = "1.19.1"
 coreSplashscreen = "1.2.0"
 fragmentKtx = "1.9.1"
+gradle = "9.5.1"
 kotlin = "2.4.21"
+kotlinGradlePlugin = "2.4.21"
 kotlinxDatetime = "0.8.0"
-kotlinxSerializationJSON = "1.12.0"
+kotlinxSerializationJSON = "1.13.0"
 kotlinxCoroutines = "1.11.0"
-agp = "9.4.1"
+agp = "9.5.1"
 composeBom = "2026.09.00"
 compose-plugin = "1.12.2"
 activityCompose = "1.13.0"
 material = "1.14.0"
+navigation = "2.10.2"
+lottie = "6.7.1"
+room = "2.8.5"
+ksp = "2.3.13"
+lifecycle = "2.9.4"
 
 [libraries]
 appcompat = { module = "androidx.appcompat:appcompat", version.ref = "appcompat" }
+com-google-devtools-ksp-gradle-plugin = { module = "com.google.devtools.ksp:com.google.devtools.ksp.gradle.plugin", version.ref = "comGoogleDevtoolsKspGradlePlugin" }
+comAndroidApplicationGradlePlugin = { module = "com.android.application:com.android.application.gradle.plugin", version.ref = "comAndroidApplicationGradlePlugin" }
+composeCompilerGradlePlugin = { module = "org.jetbrains.kotlin:compose-compiler-gradle-plugin", version.ref = "kotlinGradlePlugin" }
 coreKtx = { module = "androidx.core:core-ktx", version.ref = "coreKtx" }
 coreSplashscreen = { module = "androidx.core:core-splashscreen", version.ref = "coreSplashscreen" }
 fragmentKtx = { module = "androidx.fragment:fragment-ktx", version.ref = "fragmentKtx" }
+gradle = { module = "com.android.tools.build:gradle", version.ref = "gradle" }
+kotlinGradlePlugin = { module = "org.jetbrains.kotlin:kotlin-gradle-plugin", version.ref = "kotlinGradlePlugin" }
 kotlinxDatetime = { module = "org.jetbrains.kotlinx:kotlinx-datetime", version.ref = "kotlinxDatetime" }
 kotlinxSerialization = { module = "org.jetbrains.kotlinx:kotlinx-serialization-json", version.ref = "kotlinxSerializationJSON" }
 kotlinxCoroutines = { module = "org.jetbrains.kotlinx:kotlinx-coroutines-core", version.ref = "kotlinxCoroutines" }
@@ -26,9 +40,18 @@ androidxComposeBom = { module = "androidx.compose:compose-bom", version.ref = "c
 androidxActivityCompose = { module = "androidx.activity:activity-compose", version.ref = "activityCompose" }
 material = { module = "com.google.android.material:material", version.ref = "material" }
 material3 = { module = "androidx.compose.material3:material3" }
+orgJetbrainsKotlinPluginComposeGradlePlugin = { module = "org.jetbrains.kotlin.plugin.compose:org.jetbrains.kotlin.plugin.compose.gradle.plugin", version.ref = "kotlinGradlePlugin" }
 ui = { module = "androidx.compose.ui:ui" }
 uiToolingPreview = { module = "androidx.compose.ui:ui-tooling-preview" }
 uiTooling = { module = "androidx.compose.ui:ui-tooling" }
+
+navigation-fragment = { module = "androidx.navigation:navigation-fragment-ktx", version.ref = "navigation" }
+navigation-ui = { module = "androidx.navigation:navigation-ui-ktx", version.ref = "navigation" }
+lottie = { module = "com.airbnb.android:lottie", version.ref = "lottie" }
+roomRuntime = { module = "androidx.room:room-runtime", version.ref = "room" }
+roomKtx = { module = "androidx.room:room-ktx", version.ref = "room" }
+roomCompiler = { module = "androidx.room:room-compiler", version.ref = "room" }
+lifecycleRuntimeKtx = { module = "androidx.lifecycle:lifecycle-runtime-ktx", version.ref = "lifecycle" }
 
 [bundles]
 kotlinxEcosystem = ["kotlinxDatetime", "kotlinxSerialization", "kotlinxCoroutines"]
@@ -38,3 +61,4 @@ kotlinPluginSerialization = { id = "org.jetbrains.kotlin.plugin.serialization", 
 androidApplication = { id = "com.android.application", version.ref = "agp" }
 kotlinCompose = { id = "org.jetbrains.kotlin.plugin.compose", version.ref = "kotlin" }
 jetbrainsCompose = { id = "org.jetbrains.compose", version.ref = "compose-plugin" }
+ksp = { id = "com.google.devtools.ksp", version.ref = "ksp" }

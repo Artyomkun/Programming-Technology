@@ -34,4 +34,58 @@
 
     <string name="success_title">Профиль успешно создан!</string>
     <string name="snack_success">Данные формы успешно отправлены!</string>
+
+    <!-- DZ_7 Navigation Strings -->
+    <string name="title_first">Главная</string>
+    <string name="title_second">Каталог</string>
+    <string name="title_third">Профиль</string>
+    <string name="btn_to_second">Перейти во 2-й фрагмент</string>
+    <string name="btn_to_third">Перейти в 3-й фрагмент</string>
+    <string name="btn_back">Назад</string>
+    <string name="btn_back_to_first">Вернуться на Главный фрагмент</string>
+
+    <!-- DZ_9 Strings -->
+    <string name="dz9_app_name">DZ_9 Homework</string>
+    <string name="dz9_title_first">Главный экран</string>
+    <string name="dz9_title_second">Второй экран</string>
+    <string name="dz9_title_third">Третий экран</string>
+
+    <string name="dz10_title">Библиотека</string>
+    <string name="dz10_choose_role">Выберите роль</string>
+    <string name="dz10_reader">Читатель</string>
+    <string name="dz10_administrator">Администратор</string>
+    <string name="dz10_book_title">Название книги</string>
+    <string name="dz10_book_author">Автор</string>
+    <string name="dz10_add_book">Добавить книгу</string>
+    <string name="dz10_borrow_book">Взять</string>
+    <string name="dz10_return_book">Вернуть</string>
+    <string name="dz10_catalog">Каталог</string>
+    <string name="dz10_empty_catalog">Каталог пока пуст</string>
+    <string name="dz10_added">Книга добавлена</string>
+    <string name="dz10_add_failed">Не удалось добавить книгу. Проверьте поля и название на повтор.</string>
+    <string name="dz10_borrowed">Книга выдана вам</string>
+    <string name="dz10_borrow_failed">Книга не найдена или уже выдана</string>
+    <string name="dz10_returned">Книга возвращена</string>
+    <string name="dz10_return_failed">Эта книга не числится за вами</string>
+    <string name="dz10_available">Доступна</string>
+    <string name="dz10_unavailable">Выдана</string>
+    <string name="dz10_catalog_item">%1$s — %2$s (%3$s)</string>
+    <string name="dz10_database_error">Ошибка доступа к базе данных</string>
+
+    <string name="dz11_title">Тест: какой вы разработчик?</string>
+    <string name="dz11_intro">Ответьте на пять вопросов. Выбор сохраняется, а итог зависит от суммы набранных баллов.</string>
+    <string name="dz11_start">Начать тест</string>
+    <string name="dz11_progress">Вопрос %1$d из %2$d</string>
+    <string name="dz11_previous">Назад</string>
+    <string name="dz11_next">Далее</string>
+    <string name="dz11_score">Ваш результат: %1$d из %2$d баллов</string>
+    <string name="dz11_result_beginner_title">Исследователь</string>
+    <string name="dz11_result_beginner_description">Вы только начинаете знакомство с разработкой. Выберите небольшую задачу и попробуйте решить её на практике.</string>
+    <string name="dz11_result_practitioner_title">Уверенный практик</string>
+    <string name="dz11_result_practitioner_description">Вы умеете находить рабочие решения и готовы развивать свои навыки на новых проектах.</string>
+    <string name="dz11_result_expert_title">Командный разработчик</string>
+    <string name="dz11_result_expert_description">Вы проявляете инициативу, учитесь на практике и думаете о качестве результата.</string>
+    <string name="dz11_answers_title">Ваши ответы</string>
+    <string name="dz11_answer_summary_item">%1$d. %2$s</string>
+    <string name="dz11_restart">Начать заново</string>
 </resources>
