@@ -88,4 +88,38 @@
     <string name="dz11_answers_title">Ваши ответы</string>
     <string name="dz11_answer_summary_item">%1$d. %2$s</string>
     <string name="dz11_restart">Начать заново</string>
+
+    <string name="dz12_title">Моё местоположение</string>
+    <string name="dz12_finding_location">Определяем ваше местоположение…</string>
+    <string name="dz12_btn_my_location">Моё местоположение</string>
+    <string name="dz12_permission_denied">Разрешение на доступ к местоположению отклонено</string>
+    <string name="dz12_location_disabled">Включите геолокацию на устройстве</string>
+    <string name="dz12_my_location_marker">Моё местоположение</string>
+    <string name="dz12_my_location_snippet">Текущее местоположение</string>
+
+    <string name="dz13_title">Статьи о разработке</string>
+    <string name="dz13_fab_add">Добавить статью</string>
+    <string name="dz13_img_desc">Иллюстрация статьи</string>
+    <string name="dz13_badge_featured">Рекомендуем</string>
+    <string name="dz13_fav_desc">Добавить в избранное</string>
+    <string name="dz13_fav_toggled">Статья %1$s</string>
+    <string name="dz13_item_added">Добавлена статья №%1$d</string>
+
+    <string name="dz14_title">Мои задачи</string>
+    <string name="dz14_search_hint">Поиск по задачам</string>
+    <string name="dz14_filter_all">Все</string>
+    <string name="dz14_filter_active">Активные</string>
+    <string name="dz14_filter_completed">Готовые</string>
+    <string name="dz14_empty">Список пуст. Добавьте задачу кнопкой +</string>
+    <string name="dz14_add_task">Добавить задачу</string>
+    <string name="dz14_edit_task">Изменить задачу</string>
+    <string name="dz14_task_title_hint">Название</string>
+    <string name="dz14_task_description_hint">Описание (необязательно)</string>
+    <string name="dz14_title_required">Введите название задачи</string>
+    <string name="dz14_cancel">Отмена</string>
+    <string name="dz14_add">Добавить</string>
+    <string name="dz14_save">Сохранить</string>
+    <string name="dz14_mark_completed">Отметить выполнение</string>
+    <string name="dz14_task_deleted">Задача удалена</string>
+    <string name="dz14_undo">Отменить</string>
 </resources>
