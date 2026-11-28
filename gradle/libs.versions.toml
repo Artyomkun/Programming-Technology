@@ -21,6 +21,10 @@ lottie = "6.7.1"
 room = "2.8.5"
 ksp = "2.3.13"
 lifecycle = "2.11.1"
+glide = "5.0.10"
+picasso = "2.71828"
+coil = "2.7.0"
+viewpager2 = "1.1.0"
 
 [libraries]
 appcompat = { module = "androidx.appcompat:appcompat", version.ref = "appcompat" }
@@ -52,6 +56,10 @@ roomRuntime = { module = "androidx.room:room-runtime", version.ref = "room" }
 roomKtx = { module = "androidx.room:room-ktx", version.ref = "room" }
 roomCompiler = { module = "androidx.room:room-compiler", version.ref = "room" }
 lifecycleRuntimeKtx = { module = "androidx.lifecycle:lifecycle-runtime-ktx", version.ref = "lifecycle" }
+glide = { module = "com.github.bumptech.glide:glide", version.ref = "glide" }
+picasso = { module = "com.squareup.picasso:picasso", version.ref = "picasso" }
+coil = { module = "io.coil-kt:coil", version.ref = "coil" }
+viewpager2 = { module = "androidx.viewpager2:viewpager2", version.ref = "viewpager2" }
 
 [bundles]
 kotlinxEcosystem = ["kotlinxDatetime", "kotlinxSerialization", "kotlinxCoroutines"]

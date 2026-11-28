@@ -38,6 +38,22 @@ android {
     ndkVersion = "28.2.13676358"
 }
 
+afterEvaluate {
+    tasks.withType<org.jetbrains.kotlin.gradle.tasks.KotlinCompile>().forEach { task ->
+        val variant = task.name.removePrefix("compile").removeSuffix("Kotlin").lowercase()
+        val variantCapitalized = variant.replaceFirstChar { it.uppercase() }
+        task.dependsOn("dataBindingGenBaseClasses$variantCapitalized")
+        task.setSource(
+            fileTree("src/main/kotlin/homework/DZ_15") {
+                include("**/*.kt")
+            },
+            fileTree("build/generated/data_binding_base_class_source_out/$variant/out") {
+                include("homework/databinding/*Dz15*Binding.java")
+            }
+        )
+    }
+}
+
 dependencies {
     implementation(platform(libs.androidxComposeBom))
     implementation(libs.ui)
@@ -57,4 +73,8 @@ dependencies {
     implementation(libs.roomKtx)
     implementation(libs.lifecycleRuntimeKtx)
     ksp(libs.roomCompiler)
+    implementation(libs.glide)
+    implementation(libs.picasso)
+    implementation(libs.coil)
+    implementation(libs.viewpager2)
 }

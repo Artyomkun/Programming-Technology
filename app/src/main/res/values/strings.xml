@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">Material Form</string>
+    <string name="app_name">Галерея библиотек</string>
     <string name="form_title">Регистрация профиля</string>
     <string name="form_subtitle">Заполните данные пользователя</string>
 
@@ -122,4 +122,15 @@
     <string name="dz14_mark_completed">Отметить выполнение</string>
     <string name="dz14_task_deleted">Задача удалена</string>
     <string name="dz14_undo">Отменить</string>
+
+    <string name="dz15_title">Галерея библиотек</string>
+    <string name="dz15_glide">Glide</string>
+    <string name="dz15_picasso">Picasso</string>
+    <string name="dz15_coil">Coil</string>
+    <string name="dz15_swipe_hint">Переключайте экраны свайпом или панелью ниже</string>
+    <string name="dz15_glide_caption">Изображение загружено библиотекой Glide</string>
+    <string name="dz15_picasso_caption">Изображение загружено библиотекой Picasso</string>
+    <string name="dz15_coil_caption">Изображение загружено библиотекой Coil</string>
+    <string name="dz15_loading">Загружаем изображение…</string>
+    <string name="dz15_image_error">Не удалось загрузить изображение. Проверьте подключение к интернету.</string>
 </resources>
